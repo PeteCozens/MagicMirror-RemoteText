@@ -1,0 +1,3 @@
+.mmm-remote-text .title {
+  white-space: pre-wrap; /* preserve whitespace/newlines like calendar text */
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MMM-RemoteText",
+  "version": "1.1.0",
+  "description": "Displays remote text content with periodic refresh (node_helper fetch) and bold first line",
+  "main": "node_helper.js",
+  "keywords": [
+    "MagicMirror",
+    "module"
+  ],
+  "license": "MIT"
+}
